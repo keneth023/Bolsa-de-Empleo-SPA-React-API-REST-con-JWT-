@@ -1,4 +1,3 @@
-[README_BolsaEmpleo_SPA.md](https://github.com/user-attachments/files/30723884/README_BolsaEmpleo_SPA.md)
 # Bolsa de Empleo — SPA (React + API REST con JWT)
 
 Evolución de la Bolsa de Empleo hacia una arquitectura **desacoplada**: un **backend Spring Boot** que expone una **API REST protegida con JWT**, y un **frontend en React (Vite)** que consume esa API como una *Single Page Application*. Mismo dominio de negocio que la versión anterior (empresas, oferentes/candidatos y administrador), ahora con la lógica de presentación totalmente separada del servidor.
